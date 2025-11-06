@@ -1,0 +1,323 @@
+/* === ЦВЕТА И ПЕРЕМЕННЫЕ === */
+:root {
+    --bg: #0f172a;
+    --panel: #111827;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --primary: #60a5fa;
+    --primary-dark: #3b82f6;
+    --border: #1f2937;
+}
+
+/* === СБРОС СТИЛЕЙ === */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: radial-gradient(1200px 800px at 80% -20%, #1e293b 0%, var(--bg) 60%);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* === ССЫЛКИ === */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+a:hover {
+    color: var(--primary-dark);
+}
+
+/* === КНОПКИ === */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.15s ease;
+}
+.btn:hover {
+    transform: translateY(-1px);
+}
+.btn.primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    border: none;
+}
+.btn:not(.primary) {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+/* === ШАПКА === */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(6px);
+    background: rgba(15, 23, 42, 0.85);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px 20px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.nav-list {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+}
+
+.nav-list a {
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+.nav-list a:hover {
+    background: var(--panel);
+}
+
+/* === ВЕРХНИЙ БАННЕР === */
+.hero-banner {
+    max-width: 1000px;
+    margin: 12px auto 0;
+    padding: 0 20px;
+}
+.hero-banner img {
+    width: 100%;
+    max-height: 220px;
+    display: block;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    border: 1px solid var(--border);
+}
+
+/* === HERO === */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+.hero-text p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    display: block;
+}
+
+/* === ПРИЛИПАЮЩЕЕ ПРИВЕТСТВИЕ (ДЕСКТОП) === */
+@media (min-width: 801px) {
+    .hero {
+        position: relative;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        min-height: auto;
+    }
+
+    /* Приветствие — обычный потоковый блок, не липнет */
+    .hero-text {
+        position: static;
+        top: auto;
+        z-index: auto;
+    }
+}
+
+/* === СЕКЦИИ === */
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    scroll-margin-top: 120px;
+}
+
+.section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: var(--text);
+}
+
+/* === КАРТОЧКИ ПРОЕКТОВ === */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 14px;
+    flex-grow: 1;
+}
+
+.card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: var(--text);
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* === ТАБЛИЦА НАВЫКОВ === */
+.table-wrapper {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #0b1220;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    color: var(--text);
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+td {
+    color: var(--muted);
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* === КОНТАКТЫ === */
+.contacts {
+    display: grid;
+    gap: 12px;
+}
+
+.contacts-item {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.icon {
+    font-size: 18px;
+    width: auto;
+    text-align: left;
+    font-weight: 600;
+}
+
+/* === ФУТЕР === */
+.site-footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* === АДАПТИВНОСТЬ === */
+@media (max-width: 800px) {
+    .hero,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-photo {
+        order: -1;
+    }
+    .hero-text h1 {
+        font-size: 32px;
+    }
+    .nav-list {
+        gap: 10px;
+    }
+    .nav-list a {
+        padding: 6px 8px;
+        font-size: 14px;
+    }
+}

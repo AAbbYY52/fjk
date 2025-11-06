@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бушуев Андрей — Студент</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Наш CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="site-header">
+        <nav class="nav">
+            <a href="#top" class="logo">АБ</a>
+            <ul class="nav-list">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <!-- Верхний баннер с иллюстрацией -->
+        <div class="hero-banner">
+            <img src="https://images.unsplash.com/photo-1682686581580-d99b0230064e?q=80&w=1600&auto=format&fit=crop" alt="Иллюстрация о технологиях и обучении" loading="lazy">
+        </div>
+
+        <!-- Hero-блок -->
+        <section class="hero" id="top">
+            <div class="hero-text">
+                <h1>Привет! Я Андрей Бушуев</h1>
+                <p>Студент 2 курса. Изучаю HTML, CSS и основы JavaScript. Делаю простые, но аккуратные сайты.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary">Мои проекты</a>
+                    <a href="#contacts" class="btn">Написать</a>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <section id="about" class="section">
+            <h2>Обо мне</h2>
+            <p>Меня зовут Бушуев Андрей. Учусь на 2 курсе. Люблю, когда сайт выглядит чисто и работает на всех устройствах. Стараюсь писать понятный код и думать о пользователях.</p>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Проекты</h2>
+            <div class="projects-grid">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" alt="Лендинг">
+                    <div class="card-body">
+                        <h3>Лендинг кафе</h3>
+                        <p>Простая страница с меню, фото и контактами. Адаптивная.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1517180107641-dc70d0d58c36?q=80&w=1200&auto=format&fit=crop" alt="Портфолио">
+                    <div class="card-body">
+                        <h3>Это портфолио</h3>
+                        <p>Сейчас ты на нём. Сделал по заданию, но с душой.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2>Навыки</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Навык</th>
+                            <th>Уровень</th>
+                            <th>Где применял</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>HTML</td><td>Хорошо</td><td>Все проекты</td></tr>
+                        <tr><td>CSS (Flex, Grid)</td><td>Средне</td><td>Карточки, сетки</td></tr>
+                        <tr><td>Адаптивность</td><td>Базовый</td><td>Мобильная версия</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <h2>Контакты</h2>
+            <div class="contacts">
+                <div class="contacts-item">
+                    <span class="icon">Email</span>
+                    <div><a href="mailto:andrey@example.com">andrey@example.com</a></div>
+                </div>
+                <div class="contacts-item">
+                    <span class="icon">Telegram</span>
+                    <div><a href="https://t.me/andrey_bushuev" target="_blank" rel="noopener">@andrey_bushuev</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="site-footer">
+        <p>© 2025 Бушуев Андрей. Учебный проект по веб-технологиям.</p>
+    </footer>
+
+</body>
+</html>
